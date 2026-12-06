@@ -1,2 +1,0 @@
-Catalog snapshot UTC: 2026-12-06T13:29:18.380535+00:00
-Enabled targets: 20
